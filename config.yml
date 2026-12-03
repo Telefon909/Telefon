@@ -1,0 +1,8 @@
+# Kaynak paketi linki (Telefon-Pack.zip dosyasinin dogrudan indirme adresi).
+# Bos birakirsan telefon eski sandik gorunumuyle calisir.
+# Ornek: https://github.com/KULLANICI/REPO/raw/main/Telefon-Pack.zip
+resource-pack-url: ""
+# Paketin SHA1 degeri (README'de yaziyor). Bos birakabilirsin.
+resource-pack-sha1: ""
+# true: paketi kabul etmeyen oyuncu sunucuya giremez
+resource-pack-required: true

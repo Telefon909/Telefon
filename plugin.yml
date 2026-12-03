@@ -1,0 +1,14 @@
+name: Telefon
+version: '${project.version}'
+main: com.telefon.TelefonPlugin
+api-version: '1.21'
+description: Telefon eklentisi (banka, market, maden sat, ilanlar, mesaj, notlar, ayarlar)
+commands:
+  telefon:
+    description: Telefon komutlari
+    aliases: [phone]
+    usage: /telefon
+permissions:
+  telefon.admin:
+    description: Telefon yonetici komutlari
+    default: op
